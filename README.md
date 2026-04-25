@@ -1,4 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=ASHPAK%20INAMDAR&fontSize=35&fontColor=ffffff" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Aspiring+Cloud+Engineer;AWS+%7C+Docker+%7C+Jenkins+%7C+Terraform;CI%2FCD+Pipeline+Builder;Automation+%26+DevOps+Enthusiast" />
+</p>
 
 
 <!--
