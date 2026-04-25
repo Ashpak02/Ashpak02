@@ -1,4 +1,5 @@
-## Hi there 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=ASHPAK%20INAMDAR&fontSize=35&fontColor=ffffff" />
+
 
 <!--
 **Ashpak02/Ashpak02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
