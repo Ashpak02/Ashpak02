@@ -2,6 +2,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Aspiring+Cloud+Engineer;AWS+%7C+Docker+%7C+Jenkins+%7C+Terraform;CI%2FCD+Pipeline+Builder;Automation+%26+DevOps+Enthusiast" />
 </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,terraform,linux,python,java,git" />
+</p>
 
 
 <!--
